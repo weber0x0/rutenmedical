@@ -1,0 +1,22 @@
+{
+  "name": "rutenmedical",
+  "version": "1.0.0",
+  "description": "Ruten Medical Application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "medical",
+    "healthcare",
+    "ruten"
+  ],
+  "author": "weber0x0",
+  "license": "MIT",
+  "dependencies": {
+  },
+  "devDependencies": {
+  }
+}
